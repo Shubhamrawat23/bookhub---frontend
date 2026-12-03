@@ -42,7 +42,7 @@ jobs:
           key: ${{secrets.SERVER_SSH_KEY}}
           source: .
           target: /home/shubham/bookhub/frontend
-          exclude: ".git/**, .github/**, node_modules/**, dist/**, .env" 
+          exclude: ".git/**, .github/**, node_modules/**, dist/**, .env, README.md" 
 
       - name: build docker compose
         uses: appleboy/ssh-action@v1.0.3
