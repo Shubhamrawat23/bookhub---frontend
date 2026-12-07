@@ -601,7 +601,7 @@ export default function AdminTicketDetailsUpdate() {
                             {tktDetails?.attachment_url && (
                                 <div className="mt-1 max-w-md overflow-hidden rounded-lg border border-slate-200 bg-slate-50 p-1 shadow-sm transition hover:shadow-md">
                                     <img
-                                        src={`${BASE_URL}/${tktDetails.attachment_url}`}
+                                        src={tktDetails.attachment_url.startsWith("uploads/") ? `${BASE_URL}/${tktDetails.attachment_url}` : tktDetails.attachment_url}
                                         alt="Attachment Preview"
                                         className="w-full h-auto max-h-64 object-cover rounded-md"
                                     />

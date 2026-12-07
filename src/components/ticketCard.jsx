@@ -77,7 +77,7 @@ const TicketCard = React.memo(({ id, ticket_code, subject, description, category
             {/* Attachment */}
             {attachment_url && (
                 <a
-                    href={BASE_URL + "/" + attachment_url}
+                    href={attachment_url.startsWith("uploads/") ? BASE_URL + "/" + attachment_url : attachment_url}
                     target="_blank"
                     rel="noreferrer"
                     className="flex items-center gap-1.5 text-xs text-[#166bba] hover:underline w-fit"
