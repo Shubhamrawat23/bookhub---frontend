@@ -165,7 +165,7 @@ export default function NewTicketModal({ onClose, onSuccess, books = [] }) {
                         />
                     </div>
 
-                    {/* Attachment - UI only */}
+                    {/* Attachment */}
                     <div className="flex flex-col gap-1.5">
                         <label className="text-sm font-medium text-slate-600">
                             Attachment <span className="text-slate-400 font-normal">(optional)</span>
@@ -179,6 +179,7 @@ export default function NewTicketModal({ onClose, onSuccess, books = [] }) {
                                 type="file"
                                 name="attachment"
                                 className="hidden"
+                                accept="image/png, image/jpeg, image/jpg, image/webp, application/pdf" 
                                 onChange={handleFileChange}
                             />
                         </label>
